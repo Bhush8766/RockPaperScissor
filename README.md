@@ -1,72 +1,110 @@
-# Rock Paper Scissors Game
+# 🎮 Rock Paper Scissors Game
 
-This is a classic Rock Paper Scissors game implemented using **HTML**, **CSS**, and **JavaScript**. The game allows a user to play against the CPU, with the first to win 5 rounds declared the winner. It also includes a reset feature, a score tracker, and a modal to display the overall winner.
-
-## Table of Contents
-
-- [Rock Paper Scissors Game](#rock-paper-scissors-game)
-  - [Table of Contents](#table-of-contents)
-  - [Features](#features)
-  - [Live Demo](#live-demo)
-  - [Installation](#installation)
-  - [Usage](#usage)
-  - [Technologies Used](#technologies-used)
-  - [License](#license)
-  - [Author](#author)
-
-## Features
-
-- User vs CPU Rock Paper Scissors gameplay.
-- Score tracking for both the user and CPU.
-- Game animations for enhanced user experience.
-- Winner modal displayed after 5 rounds won by either the user or CPU.
-- Reset button to restart the game.
-- Responsive design.
-
-## Live Demo
-
-Check out the game live: [Rock Paper Scissors - Live Demo](https://ajay-dhangar.github.io/rock-paper-scissors-game/)
-
-## Installation
-
-To set up the game locally, follow these steps:
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/rock-paper-scissors-game.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd rock-paper-scissors-game
-   ```
-3. Open the `index.html` file in your web browser to play the game.
-
-## Usage
-
-- Select either **Rock**, **Paper**, or **Scissors** by clicking on the respective option.
-- The CPU will randomly select an option, and the result will be displayed.
-- The game ends when either the user or the CPU wins 5 rounds.
-- To restart the game, click the **Reset** button.
-
-## Technologies Used
-
-- **HTML5**: For structuring the webpage.
-- **CSS3**: For styling and animations.
-- **JavaScript**: For handling game logic and interactions.
-
-## License
-
-This project is licensed under the MIT License.
-
-## Author
-
-👤 **Ajay Dhangar**
-
-- GitHub: [Ajay-Dhangar](https://github.com/Ajay-Dhangar)
-- LinkedIn: [Ajay Dhangar](https://www.linkedin.com/in/ajay-dhangar)
-
-Feel free to reach out if you have any questions or suggestions!
+A simple and interactive **Rock Paper Scissors** web game built using **HTML, CSS, and JavaScript**.
+This project recreates the classic hand game in a modern web interface with animations, scoring, and a clean UI.
 
 ---
 
-© 2024 Ajay Dhangar. All rights reserved.
+## 🚀 Live Demo
+
+👉 Add your deployed link here (Netlify / GitHub Pages)
+
+---
+
+## 📌 Features
+
+* 🎯 Player vs Computer gameplay
+* 🎨 Modern UI with glassmorphism design
+* 🎬 Hand shake animation before result
+* 🏆 Score tracking system
+* 🔄 Reset game functionality
+* 🪟 Winner popup modal (First to 5 wins)
+* 📱 Fully responsive design
+
+---
+
+## 🛠️ Technologies Used
+
+* **HTML5** – Structure
+* **CSS3** – Styling & Animations
+* **JavaScript (Vanilla JS)** – Game Logic
+
+---
+
+## 📂 Project Structure
+
+```
+📁 rock-paper-scissors
+│── index.html
+│── style.css
+│── script.js
+│── 📁 images
+│     ├── rock.png
+│     ├── paper.png
+│     └── scissors.png
+```
+
+---
+
+## ⚙️ How to Run Locally
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/rock-paper-scissors.git
+```
+
+2. Open the project folder
+
+3. Run the game
+   Just open `index.html` in your browser
+
+---
+
+## 🎮 How to Play
+
+1. Click on **Rock**, **Paper**, or **Scissors**
+2. The computer will randomly select its move
+3. The result will be displayed:
+
+   * Rock beats Scissors
+   * Scissors beats Paper
+   * Paper beats Rock
+4. First to **5 wins** is the overall winner
+
+---
+
+## 📸 Screenshots
+
+*Add screenshots here for better presentation*
+
+---
+
+## 🎯 Future Improvements
+
+* 🔊 Add sound effects
+* 🤖 Improve AI logic
+* 🌐 Multiplayer support
+* ⚛️ Convert to React version
+* 🏆 Tournament mode
+
+---
+
+## 📄 License
+
+This project is for educational purposes only.
+
+---
+
+## 🙌 Acknowledgement
+
+Inspired by the classic **Rock Paper Scissors** game and developed as a mini project.
+
+---
+
+## 👨‍💻 Author
+
+**Your Name**
+Bhushan Ahire
+
+---
